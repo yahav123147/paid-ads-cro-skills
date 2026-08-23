@@ -22,7 +22,7 @@ SPACEMULT=float(os.environ.get("SPACEMULT","1.0"))    # word-gap multiplier (rec
 font=ImageFont.truetype(os.path.join(SK,"fonts","Arial Bold.ttf"),FS); SP=font.getlength(" ")*SPACEMULT
 # words Facebook/Meta dislike -> beep audio + mask text (edit as needed)
 CENSOR_SUB=["סקס","זיין","זיינ","זיון","זיוני","זונ","אורגי","פאק","מזדיי","תזיי","לזיי","נזדיי","בתחת","פורנו"]
-WHITELIST=["זייף","מזון","איזון","מזונ","סקסי","מתחת","תחתונ","תחתי"]
+WHITELIST=["זייף","מזון","איזון","מזונ","סקסי","מתחת","תחתונ","תחתי","דיזיין"]
 def hebonly(s): return re.sub(r"[^֐-׿]","",s)
 def t(s):
     if s<0:s=0
