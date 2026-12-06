@@ -29,6 +29,7 @@ These skills are designed to work with [Claude Code](https://claude.ai/claude-co
 
 | Skill | Description |
 |-------|-------------|
+| **landing-page** | 9-agent Hebrew landing page pipeline (researcher → avatar → strategist → angle → authority → copywriter → visual designer → art director → builder) with 4 approval gates. Runs yahav-copy-agent, design-strategist and yahav-design-agent in order |
 | **landing-page-design** | Landing page layout rules. Above-the-fold formula, section order, CTA design, mobile optimization |
 
 ## Installation
